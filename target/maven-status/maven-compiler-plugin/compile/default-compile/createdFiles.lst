@@ -1,0 +1,4 @@
+org/uv/util/ConnectionFactory.class
+org/uv/dao/PersonaDAO.class
+org/uv/model/Persona.class
+org/uv/dao/PersonaDAOImpl.class
